@@ -1,0 +1,1 @@
+async function r(o,c="shamcash-qr.png"){try{const t=await fetch(o);if(!t.ok)throw new Error("fetch_failed");const a=await t.blob(),n=URL.createObjectURL(a),e=document.createElement("a");e.href=n,e.download=c,document.body.appendChild(e),e.click(),e.remove(),window.setTimeout(()=>URL.revokeObjectURL(n),1500)}catch{window.open(o,"_blank","noopener,noreferrer")}}export{r as d};

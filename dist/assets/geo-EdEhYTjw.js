@@ -1,0 +1,1 @@
+function e(t,a){const n=c=>c*Math.PI/180,s=n(a.lat-t.lat),o=n(a.lng-t.lng),i=Math.sin(s/2)**2+Math.cos(n(t.lat))*Math.cos(n(a.lat))*Math.sin(o/2)**2;return 2*6371e3*Math.asin(Math.sqrt(i))}function r(t){return`https://www.google.com/maps/dir/?api=1&destination=${t.lat},${t.lng}`}function h(t){return`https://www.google.com/maps?q=${t.lat},${t.lng}`}export{r as a,e as d,h as v};

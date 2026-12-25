@@ -1,0 +1,1 @@
+function i(e){return e.replace(/[\u0660-\u0669]/g,t=>String(t.charCodeAt(0)-1632)).replace(/[\u06F0-\u06F9]/g,t=>String(t.charCodeAt(0)-1776))}function r(e){let t=i(e??"").replace(/\D/g,"");return t.startsWith("00")&&(t=t.slice(2)),t.startsWith("963")&&(t="0"+t.slice(3)),t}function n(e){return/^[0-9]{9,15}$/.test(e)}export{n as i,r as n};

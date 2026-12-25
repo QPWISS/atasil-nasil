@@ -1,0 +1,1 @@
+const e={pending:"بانتظار موافقة المتجر",accepted:"تم قبول الطلب",preparing:"قيد التحضير",ready:"جاهز للاستلام",on_the_way:"السائق بالطريق",delivered:"تم التسليم",cancelled:"ملغي",rejected:"رفضه المتجر"};export{e as S};
