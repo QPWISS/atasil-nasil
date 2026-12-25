@@ -1,0 +1,248 @@
+.shell {
+  min-height: 100dvh;
+  padding-bottom: calc(var(--nav-h) + 28px + env(safe-area-inset-bottom, 0px));
+}
+
+.shell__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--primary);
+  color: #fff;
+  padding: calc(max(env(safe-area-inset-top, 0px), 16px) + 4px) 16px 16px;
+  border-radius: 0 0 26px 26px;
+  position: relative;
+}
+
+.shell__logo {
+  border-radius: 13px;
+  flex-shrink: 0;
+}
+
+.shell__title {
+  margin: 0;
+  color: #fff;
+  font-size: 20px;
+  line-height: 1.15;
+}
+
+.shell__sub {
+  color: #cbe6ff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.shell__main {
+  padding-top: 6px;
+}
+
+/* ترويسة العنوان المركزي لصفحات الزبون (طلباتي / سلّتي / حسابي) مطابقة تماماً لصورة mare-main */
+.shell__header--title {
+  justify-content: center;
+  min-height: 68px;
+}
+
+.shell__header--title .shell__title {
+  font-size: 22px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.hdr-back-btn {
+  position: absolute;
+  inset-inline-start: 14px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  border: 0;
+  border-radius: 12px;
+  width: 38px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hdr-corner-btn {
+  position: absolute;
+  inset-inline-end: 14px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  padding: 5px 10px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* شريط التنقل السفلي */
+.shell__nav {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  margin-inline: auto;
+  width: 100%;
+  max-width: var(--app-max);
+  display: flex;
+  justify-content: space-around;
+  background: #fff;
+  border-radius: 22px 22px 0 0;
+  box-shadow: 0 -6px 22px rgba(0, 51, 102, 0.14);
+  padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
+  z-index: 10;
+}
+
+.nav__item {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding: 5px 6px 4px;
+  color: #3f525c;
+  text-decoration: none;
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.nav__item small {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.nav__item--active {
+  color: var(--primary);
+  box-shadow: inset 0 3px 0 var(--accent);
+}
+
+/* شارة عدد عناصر السلة الحمراء مثل mare-main */
+.nav-badge {
+  position: absolute;
+  top: 2px;
+  inset-inline-end: 20%;
+  background: #c0392b;
+  color: #ffffff;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.4;
+  min-width: 18px;
+  padding: 0 5px;
+  text-align: center;
+}
+
+/* ترويسة المدير / السائق / مدير المتجر المدمجة مثل صور mare-main */
+.shell__header--admin {
+  justify-content: space-between;
+  gap: 8px;
+  padding-inline: 14px;
+}
+
+.admin-hdr__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.admin-hdr__user {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.admin-hdr__name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.admin-hdr__logout {
+  flex: none;
+  background: #ffffff;
+  color: var(--primary);
+  border: 0;
+  border-radius: 12px;
+  padding: 6px 14px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.nav__item--btn {
+  background: transparent;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.shell__nav--five {
+  display: grid !important;
+  grid-template-columns: repeat(5, 1fr) !important;
+}
+
+.shell__nav--five .nav__item {
+  font-size: 20px;
+  padding: 6px 2px;
+}
+
+.shell__nav--five .nav__item small {
+  font-size: 11px;
+}
+
+/* ترويسة الصفحة الرئيسية والعملاء مع زر التبديل */
+.shell__header--home {
+  justify-content: space-between;
+  border-radius: 0 !important;
+  padding-bottom: 10px !important;
+}
+
+.shell__header--customer {
+  justify-content: space-between;
+}
+
+.hdr-mode-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #cbe6ff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.hdr-switch-btn {
+  flex: none;
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 12px;
+  padding: 6px 11px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* شاشة الدخول والتسجيل تبدأ مباشرة من الأعلى بدون حشوة إضافية */
+.shell--auth {
+  padding-bottom: 24px;
+}
+
+.shell--auth .shell__main {
+  padding-top: 0;
+}

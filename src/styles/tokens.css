@@ -1,0 +1,28 @@
+:root {
+  /* الألوان */
+  --bg: #f5f5dc;
+  --bg-outer: #e9e7c9;
+  --card: #ffffff;
+  --ink: #003366;
+  --muted: #333333;
+  --primary: #003366;
+  --accent: #3399ff;
+  --accent-ink: #002244;
+  --line: #e4e0c4;
+  --ok: #14612f;
+  --ok-bg: #d6efdc;
+  --warn: #5b4700;
+  --warn-bg: #f1e6b8;
+  --bad: #c0392b;
+  --bad-bg: #f6d8d4;
+
+  /* الأبعاد */
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow: 0 2px 10px rgba(0, 51, 102, 0.08);
+  --app-max: 480px;
+  --nav-h: 64px;
+
+  /* الخطوط */
+  --font: 'Cairo', 'Tahoma', 'DejaVu Sans', sans-serif;
+}
